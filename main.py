@@ -1,6 +1,6 @@
 """AI Stocks or Bitcoin: One Line, One Year Out.
 
-Prints the one-line answer (96 characters, limit 100). Earnings over hope, one year out.
+Prints the one-line answer (96 characters, limit 100). Cash flow over hope, one year out.
 """
 
 ANSWER = (
