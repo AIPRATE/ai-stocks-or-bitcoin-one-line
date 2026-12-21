@@ -1,6 +1,8 @@
+#!/usr/bin/env python3
 """AI Stocks or Bitcoin: One Line, One Year Out.
 
-Prints the one-line answer (96 characters, limit 100). Earnings and cash flow beat hope, one year out.
+Prints the one-line answer (96 characters, limit 100):
+earnings and cash flow beat hope-driven swings, one year out.
 """
 
 ANSWER = (
