@@ -1,3 +1,9 @@
+![make.fun](https://make.fun/badge/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b.svg)
+![rank](https://make.fun/badge/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b/AIPRATE/ai-stocks-or-bitcoin-one-line/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b/AIPRATE/ai-stocks-or-bitcoin-one-line/reward.svg)
+
+[make.fun 任务页](https://make.fun/bounty/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b)
+
 # AI Stocks or Bitcoin: One Line, One Year Out
 
 ## Answer
